@@ -1,0 +1,181 @@
+# =========================
+# 의존성 패키지 및 패키지 매니저
+# =========================
+node_modules/
+jspm_packages/
+bower_components/
+
+# 패키지 매니저 캐시
+.pnpm-store/
+.npm/
+.yarn/
+.yarn-cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# =========================
+# 로그
+# =========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# OS 메타데이터
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# 에디터 및 IDE
+# =========================
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Visual Studio / Rider
+.vs/
+_ReSharper*/
+*.DotSettings.user
+
+# =========================
+# AI / 개발 보조 도구 (개인 설정 파일)
+# CLAUDE.md는 프로젝트 규칙 파일이므로 제외하지 않음
+# =========================
+.continuum/
+.idx/
+.cloudshell_state
+.aichat/
+.gpt-pilot/
+.prompt/
+*.prompt
+
+# Claude / Gemini / 기타 (개인 설정 디렉터리만 제외)
+.claude/
+.gemini/
+.ai/
+.prompts/
+
+# =========================
+# 환경변수 및 보안
+# =========================
+.env
+.env.*
+*.local
+
+# 인증서 / 키 파일
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+*.cer
+
+# AWS / 클라우드 인증
+.aws/
+.azure/
+.gcp/
+
+# =========================
+# 빌드 결과물
+# =========================
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+storybook-static/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# =========================
+# 테스트 및 임시파일
+# =========================
+tmp/
+temp/
+.cache/
+.parcel-cache/
+.eslintcache
+
+# =========================
+# 프레임워크별
+# =========================
+
+# Angular
+.angular/
+
+# =========================
+# 압축 파일
+# =========================
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# =========================
+# 데이터베이스 및 로컬 실행파일
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Java / Spring
+# =========================
+target/
+.gradle/
+.mvn/
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+.venv/
+venv/
+.envrc
+
+# =========================
+# C# / .NET
+# =========================
+bin/
+obj/
+
+# =========================
+# AI 지침 파일 추적 예외
+# 아래 파일들은 프로젝트 규칙 파일이므로 저장소에 포함합니다.
+# =========================
+!CLAUDE.md
+!GEMINI.md
+!AGENTS.md
+!.cursorrules
+!.windsurfrules
+!.github/copilot-instructions.md
+!pre-commit
+!install-hooks.sh
